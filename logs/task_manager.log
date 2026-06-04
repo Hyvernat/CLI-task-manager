@@ -1,0 +1,7 @@
+2026-06-04 16:32:56 [INFO] Task added: [1] Task one (priority=low)
+2026-06-04 16:32:56 [INFO] Task added: [2] Task two (priority=medium)
+2026-06-04 16:32:56 [INFO] Task added: [1] Write unit tests (priority=high)
+2026-06-04 16:32:56 [WARNING] Task 999 not found
+2026-06-04 16:32:56 [INFO] Task added: [1] Task to delete (priority=medium)
+2026-06-04 16:32:56 [INFO] Task 1 deleted
+2026-06-04 16:32:56 [INFO] Task added: [1] Persisted task (priority=low)
